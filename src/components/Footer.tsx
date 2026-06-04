@@ -22,17 +22,17 @@ const InstagramIcon = ({ className }: { className?: string }) => (
 
 const Footer: React.FC = () => {
   return (
-    <footer className="bg-white border-t border-slate-200 pt-20 pb-10">
-      <div className="max-w-7xl mx-auto px-4 md:px-8">
-        <div className="grid lg:grid-cols-4 gap-12 mb-16">
-          <div className="col-span-2">
+    <footer className="bg-white border-t border-slate-200 pt-16 md:pt-20 pb-10">
+      <div className="max-w-7xl mx-auto px-6 md:px-8">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+          <div className="sm:col-span-2 lg:col-span-2">
             <div className="flex items-center gap-3 mb-6">
-              <img src="/logo_transparent.png" alt="Get Grades Logo" className="w-10 h-10 object-contain" />
-              <h2 className="text-2xl font-black text-deep-trust-blue uppercase tracking-tighter">
-                Get Grades <span className="text-slate-400 font-medium tracking-normal text-lg">Career Institute</span>
+              <img src="/logo_transparent.png" alt="Get Grades Logo" className="w-10 h-10 object-contain shrink-0" />
+              <h2 className="text-xl sm:text-2xl font-black text-deep-trust-blue uppercase tracking-tighter leading-tight">
+                Get Grades <span className="text-slate-400 font-medium tracking-normal text-base sm:text-lg block sm:inline">Career Institute</span>
               </h2>
             </div>
-            <p className="text-slate-500 max-w-sm mb-8 leading-relaxed">
+            <p className="text-slate-500 max-w-sm mb-8 leading-relaxed text-sm sm:text-base">
               Empowering students to excel in competitive exams through high-fidelity pedagogy, expert faculty, and personalized mentorship since 2004.
             </p>
             <div className="flex gap-4">
@@ -55,31 +55,31 @@ const Footer: React.FC = () => {
           </div>
 
           <div className="space-y-6">
-            <h3 className="text-sm font-bold text-slate-900 uppercase tracking-widest">Connect with Us</h3>
+            <h3 className="text-xs sm:text-sm font-bold text-slate-900 uppercase tracking-widest">Connect with Us</h3>
             <div className="space-y-4">
-              <a href="tel:+919823942543" className="flex items-center gap-3 text-slate-600 hover:text-deep-trust-blue transition-colors group">
-                <div className="w-8 h-8 rounded-lg bg-slate-50 flex items-center justify-center group-hover:bg-indigo-50">
+              <a href="tel:+919823942543" className="flex items-center gap-3 text-slate-600 hover:text-deep-trust-blue transition-colors group text-sm sm:text-base">
+                <div className="w-8 h-8 rounded-lg bg-slate-50 flex items-center justify-center group-hover:bg-indigo-50 shrink-0">
                   <Phone size={16} />
                 </div>
                 <span className="font-semibold">+91 98239 42543</span>
               </a>
-              <a href="tel:+919923942543" className="flex items-center gap-3 text-slate-600 hover:text-deep-trust-blue transition-colors group">
-                <div className="w-8 h-8 rounded-lg bg-slate-50 flex items-center justify-center group-hover:bg-indigo-50">
+              <a href="tel:+919923942543" className="flex items-center gap-3 text-slate-600 hover:text-deep-trust-blue transition-colors group text-sm sm:text-base">
+                <div className="w-8 h-8 rounded-lg bg-slate-50 flex items-center justify-center group-hover:bg-indigo-50 shrink-0">
                   <Phone size={16} />
                 </div>
                 <span className="font-semibold">+91 99239 42543</span>
               </a>
-              <a href="mailto:info@getgrades.in" className="flex items-center gap-3 text-slate-600 hover:text-deep-trust-blue transition-colors group">
-                <div className="w-8 h-8 rounded-lg bg-slate-50 flex items-center justify-center group-hover:bg-indigo-50">
+              <a href="mailto:info@getgrades.in" className="flex items-center gap-3 text-slate-600 hover:text-deep-trust-blue transition-colors group text-sm sm:text-base">
+                <div className="w-8 h-8 rounded-lg bg-slate-50 flex items-center justify-center group-hover:bg-indigo-50 shrink-0">
                   <Mail size={16} />
                 </div>
-                <span className="font-semibold">info@getgrades.in</span>
+                <span className="font-semibold break-all">info@getgrades.in</span>
               </a>
             </div>
           </div>
 
           <div className="space-y-6">
-            <h3 className="text-sm font-bold text-slate-900 uppercase tracking-widest">Our Location</h3>
+            <h3 className="text-xs sm:text-sm font-bold text-slate-900 uppercase tracking-widest">Our Location</h3>
             <div className="flex gap-3 text-slate-600">
                <div className="w-8 h-8 rounded-lg bg-slate-50 flex items-center justify-center shrink-0">
                   <MapPin size={16} />
@@ -91,11 +91,11 @@ const Footer: React.FC = () => {
           </div>
         </div>
 
-        <div className="pt-10 border-t border-slate-100 flex flex-col md:flex-row justify-between items-center gap-4 text-xs font-bold text-slate-400 uppercase tracking-[0.2em]">
+        <div className="pt-10 border-t border-slate-100 flex flex-col md:flex-row justify-between items-center gap-6 text-[10px] sm:text-xs font-bold text-slate-400 uppercase tracking-[0.2em] text-center md:text-left">
           <p>© 2026 Get Grades Career Institute. All Rights Reserved.</p>
-          <div className="flex gap-8">
-            <a href="#" className="hover:text-deep-trust-blue">Privacy Policy</a>
-            <a href="#" className="hover:text-deep-trust-blue">Terms of Service</a>
+          <div className="flex gap-6 sm:gap-8">
+            <a href="#" className="hover:text-deep-trust-blue transition-colors">Privacy Policy</a>
+            <a href="#" className="hover:text-deep-trust-blue transition-colors">Terms of Service</a>
           </div>
         </div>
       </div>
