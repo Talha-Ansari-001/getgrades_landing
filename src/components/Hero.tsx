@@ -55,14 +55,16 @@ const Hero: React.FC = () => {
           </motion.p>
 
           <motion.div variants={itemVariants} className="flex flex-col sm:flex-row items-center gap-6">
-            <motion.button
-              whileHover={{ scale: 1.03, boxShadow: "0 10px 15px -3px rgba(245, 158, 11, 0.2)" }}
-              whileTap={{ scale: 0.98 }}
-              className="group w-full sm:w-auto px-8 py-4 bg-amber-500 text-slate-950 font-bold rounded-xl shadow-2xl flex items-center justify-center gap-2 transition-all hover:bg-amber-600"
-            >
-              Start Your Journey
-              <ArrowRight className="group-hover:translate-x-1 transition-transform" size={20} />
-            </motion.button>
+            <a href="#contact" className="w-full sm:w-auto">
+              <motion.button
+                whileHover={{ scale: 1.03, boxShadow: "0 10px 15px -3px rgba(245, 158, 11, 0.2)" }}
+                whileTap={{ scale: 0.98 }}
+                className="group w-full px-8 py-4 bg-amber-500 text-slate-950 font-bold rounded-xl shadow-2xl flex items-center justify-center gap-2 transition-all hover:bg-amber-600"
+              >
+                Start Your Journey
+                <ArrowRight className="group-hover:translate-x-1 transition-transform" size={20} />
+              </motion.button>
+            </a>
             <a href="#programs" className="relative group w-full sm:w-auto text-center px-4 py-2 text-slate-600 font-bold hover:text-deep-trust-blue transition-colors">
               Explore Programs
               <span className="absolute bottom-0 left-0 w-0 h-[2px] bg-deep-trust-blue transition-all duration-300 group-hover:w-full" />
